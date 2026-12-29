@@ -44,7 +44,7 @@ the best motivation there is.
 - [ ] Q8
 
 ## Housekeeping
-- [ ] Link pass: open every resource in `RESOURCES.md` on a machine with web access; fix the moved ones
+- [ ] Link pass: open the resources in the stage guides on a machine with web access; fix the moved ones
 - [ ] Study partner / Discord found (by Stage 02)
 - [ ] Progress made public (by Stage 06)
 - [ ] Billing alarm set before first cloud account
@@ -71,11 +71,12 @@ the best motivation there is.
 - [ ] P-mini Sampling profiler → trace events
 
 ## Milestones
-- [ ] Month 1 — tiny Python programs
-- [ ] Month 3 — real coding ability
-- [ ] Month 6 — backend projects
-- [ ] Month 9 — internship / junior applications sent
-- [ ] Month 12 — respectable SWE skills
-- [ ] Month 18 — strong SWE / backend candidate
-- [ ] Month 24+ — advanced infra territory
+Months assume 20–25 hours a week (see `ROADMAP.md`); at 10–12 hours, add about half again.
+- [ ] Month 3–4 — comfortable in Python + git; P1 on GitHub
+- [ ] Month 8 — NeetCode 150 done; LRU cache, DAG scheduler, profiler built
+- [ ] Month 13 — backend deployed; internship / junior applications sent
+- [ ] Month 18 — concurrency solid; crawler built
+- [ ] Month 24 — system design competent
+- [ ] Month 31 — distributed-systems foundations
+- [ ] Month 40+ — inference-infra stages done
 - [ ] First OpenAI / Anthropic-style infra interview attempted

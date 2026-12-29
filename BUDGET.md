@@ -23,4 +23,4 @@ Rules:
 - Never pay for a course before finishing its free equivalent's first chapter.
 - Cloud: alarm at $20, budget cap at $50, destroy everything with `terraform destroy` when
   done, never leave a GPU instance running overnight.
-- Books: libraries, used copies, and the free online editions listed in `RESOURCES.md`.
+- Books: libraries, used copies, and the free online editions listed in each stage guide.

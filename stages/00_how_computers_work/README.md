@@ -35,7 +35,7 @@
 - Draw, on paper, what happens when you type a URL and press Enter (client → DNS →
   server → response → browser draws it). Keep the drawing; you'll redraw it in Stage 07
   with ten more boxes.
-- Install Python and VS Code (`LEARNING_GUIDE.md` §8) and run one line: `print("hi")`.
+- Install Python and VS Code (`LEARNING_GUIDE.md` §10) and run one line: `print("hi")`.
 
 ## ✅ Checkpoint
 - [ ] You can explain to a friend what a CPU, memory and storage each do.

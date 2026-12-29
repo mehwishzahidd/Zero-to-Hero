@@ -69,7 +69,7 @@ this shape instead:
 
 ---
 
-## 3b. The bad-week plan
+### The bad-week plan
 
 Bad weeks will happen: work, school, illness, life. The goal in a bad week is not
 progress, it's keeping the habit alive. The minimum that counts as a win:
@@ -82,7 +82,7 @@ progress, it's keeping the habit alive. The minimum that counts as a win:
 Log it as a normal week in `PROGRESS.md`. Three bad weeks in a row is a signal to shrink
 the weekly target, not to quit. Missing a day is fine; a zero week is what kills plans.
 
-## 3c. Accountability (don't do this alone)
+### Accountability (don't do this alone)
 
 - By Stage 02: find **one study partner or one Discord** (Python Discord, r/learnpython,
   a local group). Post what you did each week. One sentence is enough.
@@ -91,13 +91,15 @@ the weekly target, not to quit. Missing a day is fine; a zero week is what kills
   referral network that infra hiring actually runs on (`YEAR_ONE_JOB.md`).
 - From Stage 11: monthly mocks with a human. AI mocks in between (`AI_TUTOR.md`).
 
+---
+
 ## 4. How to study so it actually sticks
 
 - **Active recall.** After a lesson, close it and write out (or say aloud) what you
   learned without looking. Then check. The struggle to remember is what builds memory.
 - **Explain it to a rubber duck.** If you can't explain a concept in plain words, you
   don't know it yet. This is also exactly what interviews test.
-- **Keep a learning journal** (`notes/` folder, one file per stage). Write: what I
+- **Keep a learning journal** (`notes/journal.md`). Write: what I
   learned, what confused me, what I'd tell past-me. Two minutes a day.
 - **Spaced review.** Every Sunday, re-do one exercise from two stages ago. Use Anki
   (free flashcard app) for vocabulary if you like — but for code, re-typing beats cards.

@@ -28,8 +28,8 @@ P10 LLM scheduler (batching + priorities + streaming + KV-cache simulation)
 🔥  Advanced Anthropic interview prep
 ```
 
-Each project lives in its own folder under `projects/` once you start it (e.g.
-`projects/03_crawler/`). Write a short `DESIGN.md` in each one: what it does, the key
+Each project already has its own folder under [`projects/`](./projects/) (e.g.
+`projects/p03_crawler/`). Fill in the short `DESIGN.md` in each one: what it does, the key
 decisions, and what broke when it was attacked.
 
 ---

@@ -1,45 +1,31 @@
 # 🧗 Zero → Infrastructure / ML Inference SWE
 
-A from-scratch, one-person curriculum for going from **"what is programming?"** to being
-able to walk into an **Anthropic / OpenAI-style infrastructure & inference SWE interview**
-and have nothing they ask feel unfamiliar.
+A step-by-step path from **"what is programming?"** to being ready for an **Anthropic /
+OpenAI-style infrastructure and inference SWE interview**. It assumes you know nothing yet.
 
-Right now words like *KV cache, MVCC, WAL, DAG, semaphores, sharding, inference
-scheduling* sound like another language. That's fine. Those are Level-100 words. You are
-at Level 1, and this repo is the road between the two.
+## 🟢 Start here
 
-```
-📍 START                                                              🏁 FINISH
-   Python / programming fundamentals   ───────────────────▶   Advanced infrastructure SWE
-                                                              distributed systems + ML systems
-```
+1. Read [`LEARNING_GUIDE.md`](./LEARNING_GUIDE.md) (10 minutes) and install the tools in its §10.
+2. If "terminal", "server" or "CPU" are fuzzy words, do
+   [Stage 00](./stages/00_how_computers_work/) first (2–3 weeks). If you already know some
+   programming, use [`PLACEMENT.md`](./PLACEMENT.md) to find your stage.
+3. Run your first program:
+   ```bash
+   python3 stages/01_python/01_hello_world.py
+   ```
+4. Work through the [Stage 01](./stages/01_python/) lessons in order, then its exercises:
+   ```bash
+   python3 stages/01_python/exercises/check.py
+   ```
+5. When the checker is all green, tick Stage 01 in [`PROGRESS.md`](./PROGRESS.md), commit, and
+   open the next stage.
 
----
-
-## The three files that matter
-
-| File | What it is |
-|---|---|
-| [`ROADMAP.md`](./ROADMAP.md) | **The destination map.** All 40 skill groups, the honest timeline, how it maps to the interview rounds, and what "ready" actually means. Read once now, re-read every few months. |
-| [`PROJECTS.md`](./PROJECTS.md) | **The 10 projects you will build**, in order, plus the ways each one gets attacked afterwards. |
-| [`PROGRESS.md`](./PROGRESS.md) | **Your checklist.** Tick things off as you go. Commit it. |
-| [`LEARNING_GUIDE.md`](./LEARNING_GUIDE.md) | **How to learn from zero:** weekly rhythm, how to use the resources, what to do when stuck. Read before Stage 00. |
-| [`LEETCODE.md`](./LEETCODE.md) | **The LeetCode plan:** phases tied to stages, pattern lists, and the problems shaped like the real rounds. |
-| [`GLOSSARY.md`](./GLOSSARY.md) | **The scary words in plain English**, with the stage where each one clicks. |
-| [`RESOURCES.md`](./RESOURCES.md) | **The whole library** — every book, course and practice site from every stage, in one place. |
-| [`PLACEMENT.md`](./PLACEMENT.md) | **Not at zero?** A per-stage self-check so you start where you belong. |
-| [`AI_TUTOR.md`](./AI_TUTOR.md) | **Using Claude / ChatGPT as a tutor** without cheating yourself: the rules, and prompts by stage. |
-| [`YEAR_ONE_JOB.md`](./YEAR_ONE_JOB.md) | **Getting hired on the way up:** the three realistic first roles, when to apply, the résumé built from these projects, referrals. |
-| [`BUDGET.md`](./BUDGET.md) | **What it costs** stage by stage, and the free path through all of it. |
-| [`projects/`](./projects/) | **Project skeletons** with design-doc and decision-log templates, and runnable attack scripts. |
-| [`notes/`](./notes/) | **Your running threads:** story bank, journal, LeetCode redo list, unanswered questions, safety notes, designs. |
+**That's the whole method: one stage at a time, code every day, and build the project.**
+Everything you need for a stage is on that stage's page.
 
 ---
 
-## 🚦 The learning order (this is the order, not the checklist)
-
-Each step is a folder under [`stages/`](./stages/) with its goals, topics, a checkpoint
-that tells you when you're done, and the project that goes with it.
+## 🚦 The learning order
 
 | Step | Stage | Roadmap groups | Project |
 |---|---|---|---|
@@ -66,84 +52,27 @@ that tells you when you're done, and the project that goes with it.
 | 20 | [`20_mock_interviews`](./stages/20_mock_interviews/) — behavioral, communication, project deep dive, values & safety, mock loops | 37, 38, 39 | 🔥 |
 | 21 | [`21_beyond`](./stages/21_beyond/) — optional extras: Go/Rust, computer architecture, math, gRPC, Linux perf, storage, search, open source | — | — |
 
-> 🟢 = runnable lessons plus an auto-grader you can use today (Stages 01 and 02). Later
-> stages get their lessons built as you reach them: say "ready for Stage N". Every stage guide assumes zero prior knowledge and has:
-> a plain-English intro, why interviews care, a time estimate, ordered modules, a full
-> resource list (books · courses · practice · reference, 🆓/💰, ⭐ start-here), practice
-> exercises, beginner pitfalls, a done-when checkpoint and its project.
+🟢 = has runnable lessons and an auto-grader. The other stages are guides: a plain-English
+intro, a time estimate, modules in order, resources, exercises, a checkpoint and a project.
+
+How long it takes: see [Milestones](./ROADMAP.md#-milestones-at-2025-hoursweek-from-true-zero).
 
 ---
 
-## ⏱️ The honest timeline
+## 📂 Other pages, for when you need them
 
-| Time from now | Realistic level |
+| When | Open |
 |---|---|
-| 0–3 months | Programming fundamentals, Python, Git, basic SQL, basic DSA |
-| 3–6 months | Backend apps, APIs, databases, testing, Docker |
-| 6–12 months | Solid junior SWE, stronger DSA, basic system design, concurrency intro |
-| 12–18 months | Strong backend interview prep, distributed-systems foundations |
-| 18–24 months | Advanced infra projects, database internals, production-style systems |
-| 2–3+ years | Realistic shot at OpenAI/Anthropic-style infra loops |
+| You want to see the destination | [`ROADMAP.md`](./ROADMAP.md): all 40 skill groups, milestones, interview rounds |
+| You finish a stage | [`PROGRESS.md`](./PROGRESS.md): the checklist |
+| You start a project | [`PROJECTS.md`](./PROJECTS.md) for what to build, [`projects/`](./projects/) for the folder to build it in |
+| You start LeetCode (after Stage 01/02) | [`LEETCODE.md`](./LEETCODE.md) |
+| A word makes no sense | [`GLOSSARY.md`](./GLOSSARY.md) |
+| You want one course or book per stage | [`RESOURCES.md`](./RESOURCES.md) |
+| You want to use Claude or ChatGPT to learn | [`AI_TUTOR.md`](./AI_TUTOR.md) |
+| You want to know the cost | [`BUDGET.md`](./BUDGET.md) |
+| You're ready to apply for jobs (Stage 10) | [`YEAR_ONE_JOB.md`](./YEAR_ONE_JOB.md) |
+| You want somewhere to write | [`notes/`](./notes/): journal, stories, redo list, questions |
 
-**"Could I apply?"** — within the first year (internships / junior roles).
-**"Could I understand all the rounds?"** — ~1.5–2 years.
-**"Could I be competitive with people who ran infra in production?"** — 2–4 years.
-
-You get jobs, build experience and earn money *during* the climb. You don't wait until
-you're Anthropic-ready to do anything.
-
----
-
-## 🟢 Start here, today
-
-1. Read [`LEARNING_GUIDE.md`](./LEARNING_GUIDE.md) (10 minutes) and skim
-   [`ROADMAP.md`](./ROADMAP.md) once so you know where the road goes. Don't try to learn
-   it. Just look at the map.
-1b. If "terminal", "server" or "CPU" are fuzzy words, do
-   [`stages/00_how_computers_work`](./stages/00_how_computers_work/) first (2–3 weeks).
-2. Run your first program:
-   ```bash
-   python3 stages/01_python/01_hello_world.py
-   ```
-3. Work through the Stage 01 lessons in order, then the auto-graded exercises:
-   ```bash
-   python3 stages/01_python/exercises/check.py
-   ```
-4. Tick off Stage 01 in [`PROGRESS.md`](./PROGRESS.md) and commit.
-5. `make check` runs every stage's grader, `make lessons` smoke-runs every lesson file, and
-   `make attack` runs the project attack scripts.
-
-Stage 02's lessons and exercises are already built. When its checker is all green, say
-**"ready for Stage 03"**.
-
----
-
-## How this repo is organized
-
-```
-.
-├── README.md        ← you are here: the order + how to start
-├── ROADMAP.md       ← the 40-group destination map
-├── PROJECTS.md      ← the 10-project ladder + attack scenarios
-├── PROGRESS.md      ← your checklist
-├── LEARNING_GUIDE.md ← how to learn from zero (read first)
-├── LEETCODE.md      ← the practice plan
-├── GLOSSARY.md      ← scary words, plain English
-├── RESOURCES.md     ← every resource, one page
-├── PLACEMENT.md · AI_TUTOR.md · YEAR_ONE_JOB.md · BUDGET.md
-├── Makefile         ← make check / lessons / test / attack / anki
-├── projects/        ← skeletons, DESIGN.md templates, attack.py scripts
-├── notes/           ← story bank, journal, redo list, questions, designs
-├── anki/            ← glossary flashcards (generated)
-└── stages/
-    ├── 00_how_computers_work/           the on-ramp
-    ├── 01_python/                       🟢 runnable lessons + exercises
-    ├── 02_programming/                  🟢 runnable lessons + exercises
-    ├── 03_dsa/
-    ├── ...
-    ├── 20_mock_interviews/
-    └── 21_beyond/                       optional extras
-```
-
-> The rules: **one stage at a time. Code every day. Never skip the "build it yourself"
-> part.** Consistency beats intensity, every time.
+Shortcuts: `make check` runs the graders, `make lessons` runs every lesson, `make attack` tests
+your projects, and `make anki` rebuilds the flashcards in `anki/`.

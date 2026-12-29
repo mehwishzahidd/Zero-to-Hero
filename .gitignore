@@ -94,3 +94,6 @@ target/
 
 # exclude data from source control by default
 # /data/
+
+# Files created by running the Stage 02 lessons
+stages/*/_scratch/

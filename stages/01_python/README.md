@@ -15,7 +15,7 @@ programming *is*; everything after is building on those four ideas.
 
 **Time:** 3–5 weeks at ~10 hours/week. Don't rush it; everything else stands on this.
 
-**Prerequisites:** none. Set up the tools in `LEARNING_GUIDE.md` §8 first (Python 3,
+**Prerequisites:** none. Set up the tools in `LEARNING_GUIDE.md` §10 first (Python 3,
 VS Code, git).
 
 ---

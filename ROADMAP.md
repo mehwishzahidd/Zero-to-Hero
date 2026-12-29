@@ -21,74 +21,29 @@ understandable ideas:
 
 ---
 
-## ⏱️ The honest timeline
+## 📅 Milestones (at ~20–25 hours/week from true zero)
 
-| Time from now | Realistic level |
+| When | Where you are |
 |---|---|
-| 0–3 months | Programming fundamentals, Python, Git, basic SQL, basic DSA |
-| 3–6 months | Backend apps, APIs, databases, testing, Docker |
-| 6–12 months | Solid junior SWE level, stronger DSA, basic system design, concurrency intro |
-| 12–18 months | Strong backend interview prep, distributed-systems foundations, decent system design |
-| 18–24 months | Advanced backend/infra projects, database internals, concurrency, production-style systems |
-| 2–3+ years | Realistic shot at being *strong* in OpenAI/Anthropic-style infra loops, especially with real SWE experience |
+| Month 3–4 | Comfortable in Python + git; P1 on GitHub |
+| Month 8 | NeetCode 150 done; LRU cache, DAG scheduler, profiler built |
+| Month 13 | Deployed backend — **apply for internships / junior roles** |
+| Month 18 | Concurrency solid, crawler built — competitive for junior backend / data engineering |
+| Month 24 | System design competent — mid-level backend candidate |
+| Month 31 | Distributed-systems foundations — strong backend/infra candidate |
+| Month 40+ | Inference-infra branch done — meaningfully attempt Anthropic-style loops |
 
-Three very different goals:
-- **"Could I apply?"** — within your first year, for internships / junior SWE roles.
-- **"Could I understand all five rounds?"** — roughly 1.5–2 years of serious learning.
-- **"Could I be competitive with engineers who have production infra experience?"** —
-  2–4 years, because part of that skill comes from *operating* systems, not just studying.
+At 10–12 hours/week stretch these by roughly half again; at 30+ hours/week compress them.
+Either way the order doesn't change.
 
-Progress isn't "useless, useless, OpenAI". It looks like:
-
-```
-Month 1       tiny Python programs
-Month 3       real coding ability
-Month 6       backend projects
-Month 9       internship / junior applications
-Month 12      respectable SWE skills
-Month 18      strong SWE / backend candidate
-Month 24+     advanced infra territory
-                     ↓
-             OpenAI / Anthropic attempts
-```
-
-You get internships, apply to normal SDE jobs, build experience and earn money *during*
-the climb. You don't wait until you're Anthropic-ready to do anything.
-
-Framed as years: **2026–27 become a real SWE → 2027–28 become a strong backend/systems
-SWE → then take those infra interviews seriously.**
+You don't wait until you're Anthropic-ready to do anything: you apply for normal SDE jobs, build
+experience and earn money *during* the climb. Being competitive with engineers who have run
+infrastructure in production also takes production experience, not just study.
 
 ---
 
-## 🚦 THE ACTUAL LEARNING ORDER (save this in your head)
-
-The giant checklist below is the destination. **This is the order.**
-
-```
- 1. Python
- 2. Basic programming
- 3. DSA
- 4. Git + Linux
- 5. SQL + databases
- 6. Backend development
- 7. Networking
- 8. Operating systems
- 9. Concurrency
-10. Caching + queues + workers
-11. General system design
-12. Distributed systems
-13. Production infrastructure
-14. ML fundamentals
-15. Transformers
-16. GPU fundamentals
-17. LLM inference
-18. Batching + KV cache + scheduling
-19. Distributed / multi-GPU inference
-20. Anthropic-specific mock interviews
-```
-
-In this repo, each of those 20 steps is a folder under [`stages/`](./stages/). Work them
-in order. Nobody learns 40 categories at once. One concept unlocks the next.
+The order to learn things in is the stage table in the [`README`](./README.md#-the-learning-order).
+The checklist below is the destination, not the order.
 
 ---
 
@@ -395,29 +350,7 @@ direction without panicking, discussing failure scenarios.
 
 ### Group 40 — Projects you will build (vocabulary isn't enough)
 
-```
-PROJECT 1   Python programs
-    ↓
-PROJECT 2   REST API + Postgres
-    ↓
-PROJECT 3   Concurrent web crawler
-    ↓
-PROJECT 4   Task scheduler using DAGs
-    ↓
-PROJECT 5   Thread-safe LRU cache
-    ↓
-PROJECT 6   Webhook delivery system (workers + retries + DLQ + leases)
-    ↓
-PROJECT 7   Mini database (SQL-ish queries + indexes + joins)
-    ↓
-PROJECT 8   Distributed job queue
-    ↓
-PROJECT 9   LLM inference API
-    ↓
-PROJECT 10  LLM scheduler (batching + priorities + streaming + KV-cache simulation)
-    ↓
-🔥 Advanced Anthropic interview prep
-```
+The ten projects, in order, are in [`PROJECTS.md`](./PROJECTS.md).
 
 No copying tutorials. You build V1, then it gets attacked: *worker dies → fix it. DB
 overloaded → fix it. Two threads update at once → fix it. GPU runs out of memory. Queue
@@ -486,23 +419,6 @@ years of real experience.
   what you learned); a small fix to an open-source project you use (FastAPI, httpx, vLLM
   docs) by Stage 12.
 
-## 📅 Milestones (at ~20–25 hours/week from true zero)
-
-| When | Where you are |
-|---|---|
-| Month 3–4 | Comfortable in Python + git; P1 on GitHub |
-| Month 8 | NeetCode 150 done; LRU cache, DAG scheduler, profiler built |
-| Month 13 | Deployed backend — **apply for internships / junior roles** |
-| Month 18 | Concurrency solid, crawler built — competitive for junior backend / data engineering |
-| Month 24 | System design competent — mid-level backend candidate |
-| Month 31 | Distributed-systems foundations — strong backend/infra candidate |
-| Month 40+ | Inference-infra branch done — meaningfully attempt Anthropic-style loops |
-
-At 10–12 hours/week stretch these by roughly half again; at 30+ hours/week compress them.
-Either way the order doesn't change.
-
----
-
 ## ✅ What "ready" means
 
 Not "watched a video about semaphores". Ready means this gets thrown at you:
@@ -518,15 +434,6 @@ starving normal traffic.* And you handle each one because you understand **why**
 decision exists, not because you memorized a diagram.
 
 ---
-
-## Free resources (by stage)
-- **Groups 1–2:** [`stages/01_python/`](./stages/01_python/) and [`stages/03_dsa/`](./stages/03_dsa/).
-- **Groups 5–6:** *Operating Systems: Three Easy Pieces* (free online); Python `asyncio` docs.
-- **Groups 9, 14–15:** *Designing Data-Intensive Applications* (Kleppmann); *Database
-  Internals* (Petrov); the MIT 6.824 distributed-systems lectures (free on YouTube).
-- **Group 13:** System Design Primer (GitHub), ByteByteGo.
-- **Groups 20–29:** Karpathy's "Let's build GPT" video; the vLLM / PagedAttention paper;
-  Hugging Face inference docs.
 
 > Right now you are at Group 1 / Stage 01. Bring the whole list back to earth one group
 > at a time. See [`PROJECTS.md`](./PROJECTS.md) for what you'll build along the way and

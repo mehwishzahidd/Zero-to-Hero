@@ -19,8 +19,7 @@ template with a decision log, an empty `tests/`, and, where it makes sense, an
 | `p10_llm_scheduler/` | P10 LLM scheduler simulator | 18–19 | — (the simulator *is* the attack) |
 | `pmini_profiler/` | P-mini Profiler → trace events | 03, 13 | sample input in README |
 
-How to start one: copy `_template/` into the project folder is already done — just
-open the README, write `DESIGN.md` *before* coding (a paragraph is enough), write the
+How to start one: the folder is already set up, so open its README, write `DESIGN.md` *before* coding (a paragraph is enough), write the
 first test, then code. Run `attack.py` only once the basic version works; then fix
 whatever it breaks and write down what happened in the decision log.
 
